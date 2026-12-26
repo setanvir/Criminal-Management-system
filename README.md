@@ -67,7 +67,7 @@ Main class: `com.crimemanagement.ui.MainApp`
 - [Project description](All%20Documents/project-description.md)
 - [ERD](All%20Documents/erd.mmd)
 - [Class diagram](All%20Documents/class-diagram.mmd)
-- [Source document](All%20Documents/SOURCE_DOCUMENT.html)
+
 
 The generated assignment PDF is kept in `All Documents` locally and excluded from Git.
 
