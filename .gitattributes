@@ -1,0 +1,17 @@
+# Normalize line endings
+* text=auto
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+*.jpeg binary
+
+# Count Java source files as Java
+*.java linguist-language=Java
+
+# Detect Windows batch files correctly
+*.bat linguist-language=Batchfile
+
+# Treat documentation as documentation (excluded from language stats)
+*.md linguist-documentation
+*.mmd linguist-documentation
+All[[:space:]]Documents/** linguist-documentation

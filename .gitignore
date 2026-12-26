@@ -1,11 +1,17 @@
-﻿# Nested repo backup
-**/.git_old_backup/
-
-# Build output / runtime data
-CrimeManagementJava/bin/
-CrimeManagementJava/data/
-CrimeManagementJava/sources.txt
+# Build output
+/bin/
+/sources.txt
 *.class
 *.jar
+
+# Local runtime data (serialized records)
+/data/
+
+# Generated / archived files
 *.pdf
 *.zip
+
+# Local-only files
+/criminals.csv
+/All Documents/VIDEO_DEMO_SCRIPT.md
+/.git_old_backup/
