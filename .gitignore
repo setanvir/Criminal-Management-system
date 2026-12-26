@@ -1,0 +1,11 @@
+﻿# Nested repo backup
+**/.git_old_backup/
+
+# Build output / runtime data
+CrimeManagementJava/bin/
+CrimeManagementJava/data/
+CrimeManagementJava/sources.txt
+*.class
+*.jar
+*.pdf
+*.zip
