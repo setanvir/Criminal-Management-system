@@ -1,6 +1,6 @@
 # Criminal Management System
 
-A student-friendly desktop records application developed with **Java Swing** and **OOP**.
+A desktop application developed with **Java Swing** and **OOP**.
 The project uses no database and no third-party runtime dependencies — all records are
 stored locally using Java object serialization.
 
